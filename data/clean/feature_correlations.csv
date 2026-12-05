@@ -1,0 +1,11 @@
+feature,pearson_r,spearman_rho
+instrumentalness,-0.129,-0.17
+duration_min,-0.107,-0.083
+energy,-0.077,-0.084
+liveness,-0.034,-0.016
+tempo,0.009,-0.002
+speechiness,0.011,0.008
+valence,0.037,0.041
+danceability,0.039,0.039
+loudness,0.052,0.061
+acousticness,0.069,0.1
