@@ -4,7 +4,7 @@
 **YBS405 Big Data Management – Project 3** · Piri Reis University, Management Information Systems
 Team: Ayşe Melek Demirhan (20220305044), Mustafa Demirhan (20220305054)
 
-**Interactive dashboard:** https://claude.ai/artifact/G342bb6evduWfH5tX1AdTi  
+**Power BI dashboard (university account sign-in):** https://app.powerbi.com/links/nf8iBUzHDs?ctid=94038d92-77fe-4ba6-b1b7-f5819356689c&pbi_source=linkShare  
 **Presentation:** https://claude.ai/artifact/XyAPK5AEaf2nMxzM6uqHuj  
 **Report:** `report/Project3_Report.docx`
 
@@ -37,10 +37,9 @@ Source: https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/202
 | `build_notebook.py` | Script that generates and runs the notebook |
 | `data/spotify_songs.csv` | Raw data |
 | `data/clean/` | Clean tables: `songs_clean`, `song_genre`, `artists`, `genres`, `subgenres`, `decade_trends`, `feature_correlations` |
-| `figures/` | 14 figures used in the report |
-| `dashboard/` | Interactive dashboard (`index.html` + `data.json`) |
+| `figures/` | Figures used in the report (incl. Power BI screenshots) |
 | `report/Project3_Report.docx` | Final project report |
-| `powerbi/POWERBI_GUIDE.md` | How to rebuild the dashboard in Power BI Desktop from the clean tables |
+| `powerbi/POWERBI_GUIDE.md` | Power Query steps and DAX measures used in the Power BI dashboard |
 
 ## Cleaning steps
 - 5 rows with missing track/artist/album names removed.
@@ -56,7 +55,6 @@ jupyter notebook spotify_analysis.ipynb      # or open it in Google Colab
 # to regenerate and re-execute the notebook from scratch:
 python build_notebook.py
 ```
-To view the dashboard locally: `cd dashboard && python -m http.server` and open http://localhost:8000.
 
 ## Limitations
 The data is a January 2020 snapshot sampled from genre playlists, not a random sample of Spotify; popularity favours recently played songs; correlation is not causation.
