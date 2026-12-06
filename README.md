@@ -5,7 +5,7 @@
 Team: Ayşe Melek Demirhan (20220305044), Mustafa Demirhan (20220305054)
 
 **Power BI dashboard (university account sign-in):** https://app.powerbi.com/links/nf8iBUzHDs?ctid=94038d92-77fe-4ba6-b1b7-f5819356689c&pbi_source=linkShare  
-**Presentation:** https://claude.ai/artifact/XyAPK5AEaf2nMxzM6uqHuj  
+**Presentation (PowerPoint):** https://pirireisedutr-my.sharepoint.com/:p:/g/personal/aysemelek_demirhan_stu_pirireis_edu_tr/IQB87cWvKBQ2RZl66YZGzS2MAfUVRumSH3sqmiNqqs-aeO4?e=7l2LZ8  
 **Report:** `report/Project3_Report.docx`
 
 ## Research questions
